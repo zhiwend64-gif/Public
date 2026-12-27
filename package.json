@@ -1,0 +1,16 @@
+{
+  "name": "pao-de-kuai-online",
+  "version": "1.0.0",
+  "description": "三人局48张跑得快多人联机扑克游戏",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
